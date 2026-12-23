@@ -1,0 +1,3 @@
+aiohttp
+Pillow
+psycopg2-binary
